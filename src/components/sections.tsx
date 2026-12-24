@@ -14,13 +14,8 @@ export function Nav() {
   return (
     <header className="fixed inset-x-0 top-0 z-50">
       <nav className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-4 md:px-10">
-        <a href="#top" className="relative z-10 shrink-0" aria-label={BRAND.name}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/assets/img/logo.png"
-            alt={BRAND.name}
-            className="h-11 w-auto object-contain md:h-12"
-          />
+        <a href="#top" className="relative z-10 shrink-0 font-demeure text-lg text-plaster md:text-xl" aria-label="Interio Museum">
+          Interio Museum
         </a>
         <div className="hidden items-center gap-9 mix-blend-difference md:flex">
           {NAV.map(([label, id]) => (
