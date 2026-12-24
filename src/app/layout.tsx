@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
-import { BRAND } from "@/config";
+import { rootMetadata, localBusinessJsonLd } from "@/lib/seo";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 
@@ -18,11 +18,7 @@ const inter = Inter({
   weight: ["300", "400", "500"],
 });
 
-export const metadata: Metadata = {
-  title: `${BRAND.mark} — ${BRAND.discipline} | An empty room is only a promise`,
-  description:
-    "Scroll, and watch a bare shell become a home. Interio Museum is an interior-architecture studio template — a single-take, scroll-scrubbed walkthrough from empty room to fully composed interior, with clip-path work, a pinned material palette and count-up studio stats.",
-};
+export const metadata: Metadata = rootMetadata;
 
 export default function RootLayout({
   children,
@@ -36,6 +32,12 @@ export default function RootLayout({
         className="min-h-full bg-plaster text-ink font-demeure-sans"
         suppressHydrationWarning
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(localBusinessJsonLd),
+          }}
+        />
         <Header />
         {children}
         <Footer />

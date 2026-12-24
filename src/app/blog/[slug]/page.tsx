@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { Cta } from "@/components/page-shell";
 import { BRAND, POSTS } from "@/config";
@@ -10,7 +11,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = POSTS.find((x) => x.slug === slug);
   if (!p) return {};
-  return { title: `${p.title} — Interio Museum`, description: p.copy };
+  return pageMetadata({
+    title: `${p.title} | Interio Museum Blog`.slice(0, 60),
+    description: p.copy,
+    path: `/blog/${p.slug}`,
+    image: p.img,
+    type: "article",
+    keywords: [p.category.toLowerCase() + " interior design", "interior design ideas India"],
+  });
 }
 
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {

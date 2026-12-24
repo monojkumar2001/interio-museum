@@ -1,7 +1,13 @@
+import { pageMetadata } from "@/lib/seo";
 import { PageShell, Cta, card, h2, body } from "@/components/page-shell";
 import { STATS, BRAND, TEAM } from "@/config";
 
-export const metadata = { title: "About the Studio — Interio Museum" };
+export const metadata = pageMetadata({
+  title: "About Interio Museum | Interior Studio in Kolkata",
+  description:
+    "Meet Interio Museum, a home interior design studio in Khardah, Kolkata. Proportion, light and materials chosen well — see our team, story and studio numbers.",
+  path: "/about",
+});
 
 export default function About() {
   return (
@@ -49,7 +55,7 @@ export default function About() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={m.img}
-                  alt=""
+                  alt={`${m.name}, ${m.role} at Interio Museum Kolkata`}
                   className="h-full w-full object-cover opacity-90 transition duration-700 ease-out group-hover:scale-105 group-hover:opacity-100"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-espresso/70 via-espresso/0 to-espresso/0 transition duration-500 group-hover:from-espresso/85" />

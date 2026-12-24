@@ -1,7 +1,13 @@
+import { pageMetadata } from "@/lib/seo";
 import { PageShell, Cta, h2, body } from "@/components/page-shell";
 import { SERVICES } from "@/config";
 
-export const metadata = { title: "Services — Interio Museum" };
+export const metadata = pageMetadata({
+  title: "Interior Design Services in Kolkata | Interio Museum",
+  description:
+    "Living room, bedroom, kitchen, full home and office interior design in Kolkata by Interio Museum. See services, design points and book a free consultation.",
+  path: "/services",
+});
 
 export default function Services() {
   return (

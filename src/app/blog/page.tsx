@@ -1,10 +1,13 @@
+import { pageMetadata } from "@/lib/seo";
 import { PageShell, Cta } from "@/components/page-shell";
 import { POSTS } from "@/config";
 
-export const metadata = {
-  title: "Blog / Ideas — Interio Museum",
-  description: "Notes on composed rooms — proportion, materials and light, from the Interio Museum studio.",
-};
+export const metadata = pageMetadata({
+  title: "Interior Design Blog & Ideas | Interio Museum Kolkata",
+  description:
+    "Interior design ideas from Interio Museum, Kolkata — proportion, materials, lighting and composed rooms. Practical notes for Indian homes, updated regularly.",
+  path: "/blog",
+});
 
 function Meta({ category, date, readTime, light = false }: { category: string; date: string; readTime: string; light?: boolean }) {
   return (

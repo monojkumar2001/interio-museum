@@ -1,12 +1,14 @@
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import { BRAND, SOCIALS, FAQS } from "@/config";
 import ContactForm from "./contact-form";
 
-export const metadata = {
-  title: "Contact & Book a Consultation — Interio Museum, Khardah Kolkata",
+export const metadata = pageMetadata({
+  title: "Contact Interio Museum | Interior Design Khardah Kolkata",
   description:
-    "Talk to Interio Museum in Khardah, Kolkata. Call or WhatsApp +91 9330350328, email interiomuseum05@gmail.com, or book a free interior consultation.",
-};
+    "Contact Interio Museum in Khardah, Kolkata for home interior design. Call or WhatsApp +91 9330350328, email us, or book a free consultation today.",
+  path: "/contact",
+});
 
 const mapQuery = encodeURIComponent(
   "Deep Apartment, 12/9, Iswar Choudhury Rd, Khardah Station, Opp Muthut Finance Building"
