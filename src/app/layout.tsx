@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Fraunces, Inter } from "next/font/google";
 import "./globals.css";
 import { BRAND } from "@/config";
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
 
 const fraunces = Fraunces({
   variable: "--font-fraunces",
@@ -34,7 +36,9 @@ export default function RootLayout({
         className="min-h-full bg-plaster text-ink font-demeure-sans"
         suppressHydrationWarning
       >
+        <Header />
         {children}
+        <Footer />
       </body>
     </html>
   );
