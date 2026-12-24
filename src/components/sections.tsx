@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { usePathname } from "next/navigation";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
@@ -11,20 +12,22 @@ gsap.registerPlugin(ScrollTrigger, SplitText);
 
 /* ── Nav ─────────────────────────────────────────────────────────── */
 export function Nav() {
+  const pathname = usePathname();
+  const isHome = pathname === "/";
   return (
-    <header className="fixed inset-x-0 top-0 z-50">
+    <header className={isHome ? "fixed inset-x-0 top-0 z-50" : "fixed inset-x-0 top-0 z-50 border-b border-ink/10 bg-plaster/90 backdrop-blur-md"}>
       <nav className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-4 md:px-10">
-        <a href="/" className="relative z-10 shrink-0 font-demeure text-lg text-plaster md:text-xl" aria-label="Interio Museum">
+        <a href="/" className={`relative z-10 shrink-0 font-demeure text-lg md:text-xl ${isHome ? "text-plaster" : "text-espresso"}`} aria-label="Interio Museum">
           Interio Museum
         </a>
-        <div className="hidden items-center gap-9 mix-blend-difference md:flex">
+        <div className={`hidden items-center gap-9 md:flex ${isHome ? "mix-blend-difference" : ""}`}>
           {NAV.map(([label, id]) => (
-            <a key={id} href={id} className="text-[11px] uppercase tracking-[0.3em] text-plaster/80 transition-colors hover:text-plaster">
+            <a key={id} href={id} className={`text-[11px] uppercase tracking-[0.3em] transition-colors ${isHome ? "text-plaster/80 hover:text-plaster" : "text-espresso/70 hover:text-espresso"}`}>
               {label}
             </a>
           ))}
         </div>
-        <a href="/contact" className="text-[11px] uppercase tracking-[0.3em] text-plaster mix-blend-difference">Book a consultation</a>
+        <a href="/contact" className={`text-[11px] uppercase tracking-[0.3em] ${isHome ? "text-plaster mix-blend-difference" : "text-espresso"}`}>Book a consultation</a>
       </nav>
     </header>
   );
