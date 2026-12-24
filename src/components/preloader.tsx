@@ -48,11 +48,11 @@ export function Preloader() {
   return (
     <div ref={rootRef} className="fixed inset-0 z-[100] flex items-center justify-center bg-espresso">
       <div data-pl-inner className="flex flex-col items-center px-8 text-center">
-        <p data-pl-mark className="font-demeure text-3xl font-light tracking-[0.55em] text-plaster md:text-4xl">
+        <p data-pl-mark className="font-demeure text-2xl font-light tracking-[0.32em] text-plaster sm:text-3xl sm:tracking-[0.55em] md:text-4xl">
           {BRAND.mark}
         </p>
         <span data-pl-rule className="mt-6 block h-px w-44 origin-left bg-clay/60" />
-        <p data-pl-sub className="mt-6 text-[10px] uppercase tracking-[0.45em] text-stone">
+        <p data-pl-sub className="mt-6 text-[10px] uppercase leading-relaxed tracking-[0.28em] text-stone sm:tracking-[0.45em]">
           {BRAND.discipline} · {BRAND.city}
         </p>
       </div>

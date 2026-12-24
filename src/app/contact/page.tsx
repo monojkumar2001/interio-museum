@@ -15,7 +15,7 @@ export default function Contact() {
       title="Book a consultation."
       intro="Tell us how you want to live. Visit the studio, message us on WhatsApp, or send an enquiry below."
     >
-      <div className="grid gap-16 md:grid-cols-[1.1fr_0.9fr]">
+      <div className="grid gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         <form className="space-y-5" action={`mailto:${BRAND.email}`} method="post" encType="text/plain">
           <input required name="name" placeholder="Your name" className={input} />
           <input required type="email" name="email" placeholder="Email" className={input} />
@@ -28,14 +28,14 @@ export default function Contact() {
             <option>Office</option>
           </select>
           <textarea name="message" rows={5} placeholder="Tell us about your space…" className={input} />
-          <button className="border border-ink/25 px-9 py-4 text-[11px] uppercase tracking-[0.35em] transition-colors hover:border-clay hover:bg-clay hover:text-espresso">
+          <button className="min-h-[52px] w-full border border-ink/25 px-6 py-4 text-[11px] uppercase tracking-[0.3em] transition-colors hover:border-clay hover:bg-clay hover:text-espresso sm:w-auto sm:px-9 sm:tracking-[0.35em]">
             Send enquiry →
           </button>
         </form>
         <div>
           <h2 className={h2}>Studio</h2>
           <p className={body}>
-            <a href={`mailto:${BRAND.email}`} className="hover:text-clay">{BRAND.email}</a>
+            <a href={`mailto:${BRAND.email}`} className="break-all py-1 hover:text-clay">{BRAND.email}</a>
             <br />
             WhatsApp:{" "}
             <a href={BRAND.whatsappHref} target="_blank" rel="noreferrer" className="hover:text-clay">
@@ -66,7 +66,7 @@ export default function Contact() {
             href={`https://www.google.com/maps/dir/?api=1&destination=${mapQuery}`}
             target="_blank"
             rel="noreferrer"
-            className="mt-5 inline-flex items-center gap-3 text-[11px] uppercase tracking-[0.35em] text-clay hover:text-ink"
+            className="mt-3 inline-flex min-h-[44px] items-center gap-3 text-[11px] uppercase tracking-[0.3em] text-clay hover:text-ink sm:tracking-[0.35em]"
           >
             Get Directions <span aria-hidden>→</span>
           </a>

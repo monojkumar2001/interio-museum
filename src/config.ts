@@ -136,11 +136,11 @@ export const PROJECTS = [
   { slug:"studio-office", img:"/assets/img/work-5.png", name:"Studio Office", place:"Sector V, Kolkata", year:"2024", area:"1,500 sq ft", category:"Office", budget:"₹25–35 lakh · mid range", timeline:"6 months", copy:"A working studio with the calm of a home — linen, plaster and focus-friendly light." },
 ];
 export const SERVICES = [
-  { name:"Living Room", copy:"Proportion, seating and light composed around how you gather, read and rest.", points:["Layout & flow","Custom shelving","Layered lighting"] },
-  { name:"Bedroom", copy:"Quiet rooms for sleep — soft palettes, blackout detail and warm, dimmable light.", points:["Wardrobes & storage","Textiles & linen","Bedside lighting"] },
-  { name:"Kitchen", copy:"Kitchens detailed like furniture — stone, oak and brass that age into the room.", points:["Cabinetry design","Stone & surfaces","Appliance planning"] },
-  { name:"Full Home", copy:"The whole residence in one composition, from empty shell to the evening light.", points:["Interior architecture","Material palette","Furniture & styling"] },
-  { name:"Office", copy:"Workplaces with a home's calm — focus, meeting and rest in one plan.", points:["Workstations","Meeting rooms","Acoustic comfort"] },
+  { name:"Living Room", img:"/assets/img/project-2.jpg", copy:"Proportion, seating and light composed around how you gather, read and rest.", points:["Layout & flow","Custom shelving","Layered lighting"] },
+  { name:"Bedroom", img:"/assets/img/project-4.jpg", copy:"Quiet rooms for sleep — soft palettes, blackout detail and warm, dimmable light.", points:["Wardrobes & storage","Textiles & linen","Bedside lighting"] },
+  { name:"Kitchen", img:"/assets/img/work-1.png", copy:"Kitchens detailed like furniture — stone, oak and brass that age into the room.", points:["Cabinetry design","Stone & surfaces","Appliance planning"] },
+  { name:"Full Home", img:"/assets/img/project-1.jpg", copy:"The whole residence in one composition, from empty shell to the evening light.", points:["Interior architecture","Material palette","Furniture & styling"] },
+  { name:"Office", img:"/assets/img/work-5.png", copy:"Workplaces with a home's calm — focus, meeting and rest in one plan.", points:["Workstations","Meeting rooms","Acoustic comfort"] },
 ];
 export const PROCESS_STEPS = [
   { n:"01", name:"Consultation", copy:"We listen first — how you live, the light you wake to, what the rooms must hold." },

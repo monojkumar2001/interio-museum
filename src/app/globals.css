@@ -60,6 +60,10 @@
   }
   body {
     @apply bg-plaster text-ink;
+    overflow-x: clip;
+  }
+  img, video, iframe {
+    max-width: 100%;
   }
   html {
     @apply font-sans;

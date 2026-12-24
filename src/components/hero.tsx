@@ -158,12 +158,12 @@ export function Hero() {
             aria-hidden
             className="pointer-events-none absolute left-1/2 top-1/2 h-[70vh] w-[min(90vw,860px)] -translate-x-1/2 -translate-y-1/2 bg-[radial-gradient(ellipse_at_center,rgba(20,17,13,0.8),rgba(20,17,13,0.42)_45%,transparent_72%)]"
           />
-          <div data-hero-fade className="relative mb-7 flex items-center gap-5">
-            <span className="h-px w-12 bg-clay/60" />
-            <p className="whitespace-nowrap text-[11px] uppercase tracking-[0.55em] text-clay-soft">
+          <div data-hero-fade className="relative mb-7 flex max-w-full items-center gap-4 sm:gap-5">
+            <span className="hidden h-px w-12 shrink-0 bg-clay/60 sm:block" />
+            <p className="text-[10px] uppercase leading-relaxed tracking-[0.3em] text-clay-soft sm:whitespace-nowrap sm:text-[11px] sm:tracking-[0.55em]">
               {HERO.eyebrow}
             </p>
-            <span className="h-px w-12 bg-clay/60" />
+            <span className="hidden h-px w-12 shrink-0 bg-clay/60 sm:block" />
           </div>
           <h1 ref={titleRef} className="font-demeure text-[clamp(2.6rem,7vw,6rem)] font-light leading-[1.02] text-plaster [text-shadow:0_2px_40px_rgba(20,17,13,0.85)]">
             {titleNodes}
@@ -196,13 +196,13 @@ export function Hero() {
               {HERO.reveal}
             </span>
           </span>
-          <p data-reveal-sub className="mt-4 text-[11px] uppercase tracking-[0.45em] text-clay-soft opacity-0">
+          <p data-reveal-sub className="mt-4 px-6 text-[10px] uppercase leading-relaxed tracking-[0.3em] text-clay-soft opacity-0 sm:text-[11px] sm:tracking-[0.45em]">
             {HERO.revealSub}
           </p>
         </div>
 
         {/* HUD: stage label + progress hairline */}
-        <div data-hud className="absolute right-6 top-1/2 z-10 hidden -translate-y-1/2 flex-col items-end gap-3 md:flex [text-shadow:0_1px_16px_rgba(20,17,13,0.9)]">
+        <div data-hud className="absolute right-6 top-1/2 z-10 hidden -translate-y-1/2 flex-col items-end gap-3 lg:flex [text-shadow:0_1px_16px_rgba(20,17,13,0.9)]">
           <span className="text-[9px] uppercase tracking-[0.4em] text-plaster/60">Now composing</span>
           <span ref={stageRef} className="font-demeure text-3xl font-light tracking-[0.15em] text-plaster">
             {HERO.stages[0]}
@@ -214,7 +214,7 @@ export function Hero() {
 
         {/* scroll cue */}
         <div data-cue data-hero-fade className="absolute bottom-9 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-3 [text-shadow:0_1px_16px_rgba(20,17,13,0.9)]">
-          <span className="text-[10px] uppercase tracking-[0.5em] text-plaster/70">{HERO.cue}</span>
+          <span className="text-center text-[10px] uppercase tracking-[0.35em] text-plaster/70 sm:tracking-[0.5em]">{HERO.cue}</span>
           <span className="relative h-12 w-px overflow-hidden bg-plaster/15">
             <span className="absolute inset-x-0 top-0 h-4 animate-[cue_1.8s_ease-in-out_infinite] bg-clay" />
           </span>

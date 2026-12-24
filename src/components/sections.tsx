@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -14,21 +14,60 @@ gsap.registerPlugin(ScrollTrigger, SplitText);
 export function Nav() {
   const pathname = usePathname();
   const isHome = pathname === "/";
+  const [open, setOpen] = useState(false);
+  useEffect(() => { setOpen(false); }, [pathname]);
+  const bar = isHome && !open
+    ? "fixed inset-x-0 top-0 z-50"
+    : isHome
+      ? "fixed inset-x-0 top-0 z-50 bg-espresso/95 backdrop-blur-md"
+      : "fixed inset-x-0 top-0 z-50 border-b border-ink/10 bg-plaster/95 backdrop-blur-md";
   return (
-    <header className={isHome ? "fixed inset-x-0 top-0 z-50" : "fixed inset-x-0 top-0 z-50 border-b border-ink/10 bg-plaster/90 backdrop-blur-md"}>
-      <nav className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-4 md:px-10">
-        <a href="/" className={`relative z-10 shrink-0 font-demeure text-lg md:text-xl ${isHome ? "text-plaster" : "text-espresso"}`} aria-label="Interio Museum">
+    <header className={bar}>
+      <nav className="mx-auto flex max-w-[1400px] items-center justify-between gap-4 px-6 py-3 md:px-10 lg:py-4" aria-label="Main">
+        <a href="/" className={`relative z-10 flex min-h-[44px] shrink-0 items-center font-demeure text-lg md:text-xl ${isHome ? "text-plaster" : "text-espresso"}`} aria-label="Interio Museum — home">
           Interio Museum
         </a>
-        <div className={`hidden items-center gap-9 md:flex ${isHome ? "mix-blend-difference" : ""}`}>
+        <div className={`hidden items-center gap-7 lg:flex xl:gap-9 ${isHome && !open ? "mix-blend-difference" : ""}`}>
           {NAV.map(([label, id]) => (
-            <a key={id} href={id} className={`text-[11px] uppercase tracking-[0.3em] transition-colors ${isHome ? "text-plaster/80 hover:text-plaster" : "text-espresso/70 hover:text-espresso"}`}>
+            <a key={id} href={id} className={`flex min-h-[44px] items-center text-[11px] uppercase tracking-[0.25em] transition-colors xl:tracking-[0.3em] ${isHome ? "text-plaster/80 hover:text-plaster" : "text-espresso/70 hover:text-espresso"}`}>
               {label}
             </a>
           ))}
         </div>
-        <a href="/contact" className={`text-[11px] uppercase tracking-[0.3em] ${isHome ? "text-plaster mix-blend-difference" : "text-espresso"}`}>Book a consultation</a>
+        <div className="flex items-center gap-2 sm:gap-5">
+          <a href="/contact" className={`hidden min-h-[44px] items-center text-[11px] uppercase tracking-[0.25em] md:inline-flex xl:tracking-[0.3em] ${isHome ? "text-plaster" : "text-espresso"}`}>Book a consultation</a>
+          <button
+            type="button"
+            onClick={() => setOpen((v) => !v)}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label={open ? "Close menu" : "Open menu"}
+            className={`flex h-11 w-11 items-center justify-center lg:hidden ${isHome ? "text-plaster" : "text-espresso"}`}
+          >
+            <span className="relative block h-3.5 w-6" aria-hidden>
+              <span className={`absolute left-0 top-0 h-px w-full bg-current transition-transform duration-300 ${open ? "translate-y-[7px] rotate-45" : ""}`} />
+              <span className={`absolute left-0 top-[7px] h-px w-full bg-current transition-opacity duration-300 ${open ? "opacity-0" : ""}`} />
+              <span className={`absolute left-0 top-[14px] h-px w-full bg-current transition-transform duration-300 ${open ? "-translate-y-[7px] -rotate-45" : ""}`} />
+            </span>
+          </button>
+        </div>
       </nav>
+      {open ? (
+        <div id="mobile-menu" className={`max-h-[calc(100dvh-68px)] overflow-y-auto px-6 pb-8 pt-2 md:px-10 lg:hidden ${isHome ? "text-plaster" : "text-espresso"}`}>
+          <ul className={`divide-y ${isHome ? "divide-plaster/12" : "divide-ink/10"}`}>
+            {NAV.map(([label, id]) => (
+              <li key={id}>
+                <a href={id} onClick={() => setOpen(false)} className="flex min-h-[52px] items-center justify-between font-demeure text-2xl font-light">
+                  {label} <span aria-hidden className="text-base text-clay">→</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a href="/contact" onClick={() => setOpen(false)} className="mt-7 flex min-h-[52px] items-center justify-center border border-clay bg-clay px-6 text-[11px] uppercase tracking-[0.3em] text-espresso">
+            Book a consultation
+          </a>
+        </div>
+      ) : null}
     </header>
   );
 }
@@ -460,7 +499,7 @@ export function Footer() {
   return (
     <footer className="bg-espresso px-6 pb-10 pt-20 text-plaster md:px-10">
       <div className="mx-auto max-w-[1400px]">
-        <div className="grid gap-14 border-b border-plaster/12 pb-16 md:grid-cols-[1.3fr_1fr_1fr]">
+        <div className="grid gap-12 border-b border-plaster/12 pb-16 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr] lg:gap-14">
           <div>
             <a href="/" className="font-demeure text-3xl font-light">{BRAND.mark}</a>
             <p className="mt-5 max-w-sm text-sm font-light leading-relaxed text-plaster/60">
@@ -477,23 +516,23 @@ export function Footer() {
           </div>
           <nav aria-label="Pages">
             <p className="mb-6 text-[11px] uppercase tracking-[0.4em] text-clay-soft">Explore</p>
-            <ul className="grid grid-cols-2 gap-x-8 gap-y-3">
+            <ul className="grid grid-cols-2 gap-x-8">
               {FOOTER_LINKS.map(([label, href]) => (
-                <li key={href}><a href={href} className="text-sm font-light text-plaster/70 transition-colors hover:text-plaster">{label}</a></li>
+                <li key={href}><a href={href} className="flex min-h-[44px] items-center text-sm font-light text-plaster/70 transition-colors hover:text-plaster">{label}</a></li>
               ))}
             </ul>
           </nav>
           <div>
             <p className="mb-6 text-[11px] uppercase tracking-[0.4em] text-clay-soft">Studio</p>
             <p className="text-sm font-light leading-relaxed text-plaster/70">
-              <a href={`mailto:${BRAND.email}`} className="hover:text-plaster">{BRAND.email}</a><br /><a href={BRAND.whatsappHref} target="_blank" rel="noreferrer" className="hover:text-plaster">WhatsApp: {BRAND.whatsapp}</a><br />{BRAND.address}
+              <a href={`mailto:${BRAND.email}`} className="break-all py-1 hover:text-plaster">{BRAND.email}</a><br /><a href={BRAND.whatsappHref} target="_blank" rel="noreferrer" className="inline-block py-1 hover:text-plaster">WhatsApp: {BRAND.whatsapp}</a><br />{BRAND.address}
             </p>
             <a href="/contact" className="mt-8 inline-flex items-center gap-3 border border-plaster/25 px-7 py-3.5 text-[11px] uppercase tracking-[0.35em] transition-colors hover:border-clay hover:bg-clay hover:text-espresso">
               Book a consultation <span aria-hidden>→</span>
             </a>
           </div>
         </div>
-        <div className="flex flex-col items-center justify-between gap-3 pt-8 text-[10px] uppercase tracking-[0.25em] text-plaster/40 md:flex-row">
+        <div className="flex flex-col items-center justify-between gap-3 pt-8 text-center text-[10px] uppercase leading-relaxed tracking-[0.2em] text-plaster/40 md:flex-row md:text-left md:tracking-[0.25em]">
           <p>{BRAND.footerNote}</p>
           <p>{BRAND.discipline} · {BRAND.city}</p>
         </div>

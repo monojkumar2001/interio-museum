@@ -24,13 +24,13 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
   return (
     <main className="bg-plaster px-6 pb-[14vh] pt-36 md:px-10">
       <div className="mx-auto max-w-[1400px]">
-        <a href="/blog" className="text-[11px] uppercase tracking-[0.35em] text-stone transition-colors hover:text-clay">
+        <a href="/blog" className="inline-flex min-h-[44px] items-center text-[11px] uppercase tracking-[0.3em] text-stone transition-colors hover:text-clay sm:tracking-[0.35em]">
           <span aria-hidden>←</span> Back to blog
         </a>
 
         {/* Header */}
         <div className="mx-auto mt-12 max-w-3xl text-center">
-          <p className="flex items-center justify-center gap-4 text-[11px] uppercase tracking-[0.4em] text-clay">
+          <p className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[11px] uppercase tracking-[0.3em] text-clay sm:tracking-[0.4em]">
             <span className="h-px w-10 bg-clay/50" /> {p.category} <span className="h-px w-10 bg-clay/50" />
           </p>
           <h1 className="mt-7 font-demeure text-[clamp(2.4rem,6vw,4.5rem)] font-light leading-[1.04]">{p.title}</h1>
@@ -84,7 +84,7 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
                 </blockquote>
               ) : null}
               {i === 1 ? (
-                <figure className="my-14 md:-mx-24">
+                <figure className="my-14 lg:-mx-24">
                   <div className="relative aspect-[16/10] overflow-hidden bg-plaster-deep">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={p.inlineImg} alt={p.inlineCaption} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
