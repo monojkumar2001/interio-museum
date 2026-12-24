@@ -92,8 +92,8 @@ export const rootMetadata: Metadata = {
   publisher: SITE_NAME,
   category: "Interior Design",
   icons: {
-    icon: [{ url: LOGO_DATA_URI, type: "image/png", sizes: "64x64" }],
-    shortcut: [{ url: LOGO_DATA_URI, type: "image/png" }],
+    icon: [{ url: "/assets/favicon.svg", type: "image/svg+xml" }],
+    shortcut: [{ url: "/assets/favicon.svg", type: "image/svg+xml" }],
     apple: [{ url: LOGO_DATA_URI, type: "image/png", sizes: "64x64" }],
   },
   robots: {
