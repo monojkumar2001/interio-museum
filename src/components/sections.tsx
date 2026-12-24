@@ -14,19 +14,17 @@ export function Nav() {
   return (
     <header className="fixed inset-x-0 top-0 z-50">
       <nav className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-4 md:px-10">
-        <a href="#top" className="relative z-10 shrink-0 font-demeure text-lg text-plaster md:text-xl" aria-label="Interio Museum">
+        <a href="/" className="relative z-10 shrink-0 font-demeure text-lg text-plaster md:text-xl" aria-label="Interio Museum">
           Interio Museum
         </a>
         <div className="hidden items-center gap-9 mix-blend-difference md:flex">
           {NAV.map(([label, id]) => (
-            <a key={id} href={`#${id}`} className="text-[11px] uppercase tracking-[0.3em] text-plaster/80 transition-colors hover:text-plaster">
+            <a key={id} href={id} className="text-[11px] uppercase tracking-[0.3em] text-plaster/80 transition-colors hover:text-plaster">
               {label}
             </a>
           ))}
         </div>
-        <a href={`#${"studio"}`} className="text-[11px] uppercase tracking-[0.3em] text-plaster mix-blend-difference">
-          {BRAND.city}
-        </a>
+        <a href="/contact" className="text-[11px] uppercase tracking-[0.3em] text-plaster mix-blend-difference">Book a consultation</a>
       </nav>
     </header>
   );
@@ -451,8 +449,11 @@ export function Footer() {
   return (
     <footer className="bg-plaster px-6 py-16 md:px-10">
       <div className="mx-auto flex max-w-[1400px] flex-col items-center justify-between gap-6 border-t border-ink/12 pt-10 md:flex-row">
-        <a href="#top" className="font-demeure text-lg font-light tracking-[0.4em]">{BRAND.mark}</a>
+        <a href="/" className="font-demeure text-lg font-light tracking-[0.4em]">{BRAND.mark}</a>
         <p className="text-[11px] uppercase tracking-[0.3em] text-stone">{BRAND.email} · {BRAND.city}</p>
+        <nav className="flex flex-wrap justify-center gap-5 text-[10px] uppercase tracking-[0.2em] text-stone/70">
+          <a href="/faq" className="hover:text-clay">FAQ</a><a href="/testimonials" className="hover:text-clay">Reviews</a><a href="/blog" className="hover:text-clay">Blog</a><a href="/privacy" className="hover:text-clay">Privacy</a><a href="/terms" className="hover:text-clay">Terms</a>
+        </nav>
         <p className="text-[10px] uppercase tracking-[0.2em] text-stone/70">{BRAND.footerNote}</p>
       </div>
     </footer>

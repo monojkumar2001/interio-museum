@@ -1,19 +1,21 @@
 
 export const BRAND = {
-  name: "Aakaar Barna",
+  name: "Interio Museum",
   /** small-caps wordmark in the nav / preloader */
-  mark: "Aakaar Barna",
+  mark: "Interio Museum",
   discipline: "Interior Architecture",
-  email: "studio@aakaarbarna.archi",
+  email: "studio@interiomuseum.example",
   city: "Milan · Paris",
-  footerNote: "© 2026 Aakaar Barna (fictional) · a scroll-scrub interior template",
+  footerNote: "© 2026 Interio Museum (fictional) · a scroll-scrub interior template",
 };
 
 export const NAV = [
-  ["Approach", "approach"],
-  ["Work", "work"],
-  ["Materials", "materials"],
-  ["Studio", "studio"],
+  ["About", "/about"],
+  ["Services", "/services"],
+  ["Projects", "/projects"],
+  ["Process", "/process"],
+  ["Pricing", "/pricing"],
+  ["Contact", "/contact"],
 ] as [string, string][];
 
 /**
@@ -23,7 +25,7 @@ export const NAV = [
  * film at fixed points of the scroll (each `at:[in,out]` is 0–1 progress).
  */
 export const HERO = {
-  eyebrow: "Aakaar Barna · Interior Architecture",
+  eyebrow: "Interio Museum · Interior Architecture",
   /** the opening headline — the italic word is accented */
   title: ["An empty room", "is only a", "promise."],
   italic: "promise",
@@ -118,6 +120,51 @@ export const CLOSE = {
   title: ["Let's compose", "yours."],
   copy: "Tell us how you want to live. We'll design the rooms that make it feel inevitable.",
   cta: "Start a project",
-  contact: "studio@aakaarbarna.archi",
+  contact: "studio@interiomuseum.example",
   img: "/assets/img/project-1.jpg", // the finished, warm-lit room
 };
+
+export const PROJECTS = [
+  { slug:"skyline-penthouse", img:"/assets/img/project-1.jpg", name:"Skyline Penthouse", place:"Milan, IT", year:"2026", area:"320 m²", category:"Full Home", budget:"€€€ · premium range", timeline:"14 months", copy:"A full-home composition above the city — oak, stone and layered light turning a bare shell into a quiet, lived-in residence." },
+  { slug:"the-reading-salon", img:"/assets/img/project-2.jpg", name:"The Reading Salon", place:"Paris, FR", year:"2025", area:"180 m²", category:"Living Room", budget:"€€ · mid range", timeline:"7 months", copy:"A living room built around books, low light and long evenings — shelving, seating and shadow in balance." },
+  { slug:"garden-apartment", img:"/assets/img/project-3.jpg", name:"Garden Apartment", place:"Como, IT", year:"2025", area:"210 m²", category:"Full Home", budget:"€€€ · premium range", timeline:"11 months", copy:"Rooms that open to green — plaster, linen and travertine carrying the garden's calm indoors." },
+  { slug:"dusk-residence", img:"/assets/img/project-4.jpg", name:"Dusk Residence", place:"Geneva, CH", year:"2024", area:"260 m²", category:"Bedroom", budget:"€€ · mid range", timeline:"9 months", copy:"Bedrooms composed for dusk — smoked glass, warm brass and light that dims to the hour." },
+  { slug:"oak-kitchen", img:"/assets/img/work-1.png", name:"The Oak Kitchen", place:"Milan, IT", year:"2025", area:"48 m²", category:"Kitchen", budget:"€€ · mid range", timeline:"4 months", copy:"A kitchen in rift-sawn oak and honed stone, detailed joint by joint for daily ritual." },
+  { slug:"studio-office", img:"/assets/img/work-5.png", name:"Studio Office", place:"Paris, FR", year:"2024", area:"140 m²", category:"Office", budget:"€€ · mid range", timeline:"6 months", copy:"A working studio with the calm of a home — linen, plaster and focus-friendly light." },
+];
+export const SERVICES = [
+  { name:"Living Room", copy:"Proportion, seating and light composed around how you gather, read and rest.", points:["Layout & flow","Custom shelving","Layered lighting"] },
+  { name:"Bedroom", copy:"Quiet rooms for sleep — soft palettes, blackout detail and warm, dimmable light.", points:["Wardrobes & storage","Textiles & linen","Bedside lighting"] },
+  { name:"Kitchen", copy:"Kitchens detailed like furniture — stone, oak and brass that age into the room.", points:["Cabinetry design","Stone & surfaces","Appliance planning"] },
+  { name:"Full Home", copy:"The whole residence in one composition, from empty shell to the evening light.", points:["Interior architecture","Material palette","Furniture & styling"] },
+  { name:"Office", copy:"Workplaces with a home's calm — focus, meeting and rest in one plan.", points:["Workstations","Meeting rooms","Acoustic comfort"] },
+];
+export const PROCESS_STEPS = [
+  { n:"01", name:"Consultation", copy:"We listen first — how you live, the light you wake to, what the rooms must hold." },
+  { n:"02", name:"Concept & Drawings", copy:"Plans, proportion and flow resolved on paper before anything is built." },
+  { n:"03", name:"Materials & Budget", copy:"A palette you can touch, with a clear budget range agreed before work begins." },
+  { n:"04", name:"Build & Install", copy:"Joinery, surfaces and lighting installed and detailed joint by joint." },
+  { n:"05", name:"Styling & Handover", copy:"Furniture, art and the final layer of light — then the keys, and the evening." },
+];
+export const PACKAGES = [
+  { name:"Single Room", price:"From €180 / m²", copy:"One room, fully composed.", points:["Design concept & drawings","Material palette","Lighting plan","Styling guidance"] },
+  { name:"Full Home", price:"From €320 / m²", copy:"The complete residence, shell to styling.", points:["Interior architecture","Custom joinery design","Site supervision","Furniture & handover"] },
+  { name:"Office", price:"From €240 / m²", copy:"Workplaces composed for focus.", points:["Space planning","Workstations & meeting","Acoustic & lighting","Install coordination"] },
+];
+export const FAQS = [
+  { q:"How much does an interior project cost?", a:"It depends on area, materials and joinery. Our packages start from the per-m² ranges on the Pricing page; after a consultation we give a clear budget range before any work begins. (Template copy — replace with your real pricing.)" },
+  { q:"How long does a project take?", a:"A single room typically takes 3–5 months from drawings to handover; a full home 9–14 months. Your timeline is agreed in writing at the materials stage." },
+  { q:"Do you offer a warranty?", a:"Workmanship is covered for an agreed period after handover, and manufacturer warranties apply to fixtures and appliances. Exact terms are set in your contract. (Template copy.)" },
+  { q:"Can you work with our existing furniture?", a:"Yes — we design the emptiness first, then decide together what deserves to stay, be restored, or be replaced." },
+  { q:"Where do you work?", a:"This fictional template studio is shown in Milan · Paris. Replace with your real service area before launch." },
+];
+export const TESTIMONIALS = [
+  { quote:"They designed the emptiness first — and somehow the room finally feels like us.", name:"Sample client", detail:"Full home · fictional review for template" },
+  { quote:"Every joint, every shadow was considered. The kitchen is now our favourite room.", name:"Sample client", detail:"Kitchen · fictional review for template" },
+  { quote:"Calm process, clear budget, and light that makes evenings feel composed.", name:"Sample client", detail:"Living room · fictional review for template" },
+];
+export const POSTS = [
+  { slug:"design-the-emptiness-first", title:"Design the emptiness first", date:"2026", copy:"Why proportion and light come before furniture — and how a bare shell tells you what it wants to become.", body:["A room is not a container. Before choosing a sofa or a stone, we study the emptiness: where light enters, how you cross the space, where the eye rests.","Only then do materials earn their place — oak where hands touch, plaster where light lands, brass where evening gathers."] },
+  { slug:"a-palette-you-can-touch", title:"A palette you can touch", date:"2026", copy:"Oak, marble, travertine, brass, linen, smoked glass — choosing materials that age into the room.", body:["Materials should improve with touch and time. Rift-sawn oak darkens, unlacquered brass records your hands, linen softens.","We keep palettes short — a few things chosen well, repeated with discipline across every room."] },
+  { slug:"light-is-the-last-material", title:"Light is the last material", date:"2026", copy:"Layered, warm and dimmable to the hour: lighting as architecture, not decoration.", body:["Light is laid last and felt first. We layer it — ambient, task and glow — so a room can be bright at noon and candle-quiet at ten.","Dimmers, warm colour temperature and shadow are design tools, not afterthoughts."] },
+];
