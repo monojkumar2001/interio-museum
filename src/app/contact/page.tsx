@@ -126,11 +126,11 @@ export default function Contact() {
             <div className="rounded-3xl border border-ink/10 bg-[#faf7f0] p-6 sm:p-7">
               <h2 className="font-demeure text-2xl font-light">Follow our work</h2>
               <p className="mt-2 text-sm font-light text-stone">New rooms, materials and ideas — @interiomuseum everywhere.</p>
-              <ul className="mt-4 grid gap-2.5 sm:grid-cols-3">
+              <ul className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
                 {SOCIALS.map((s) => (
                   <li key={s.name}>
-                    <a href={s.href} target="_blank" rel="noreferrer" className="flex min-h-[52px] items-center justify-center gap-1.5 rounded-full border border-ink/15 px-4 text-sm font-medium transition hover:border-clay hover:bg-clay hover:text-white focus:outline-none focus:ring-4 focus:ring-clay/25">
-                      {s.name} <span aria-hidden>↗</span>
+                    <a href={s.href} {...(s.href.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {})} className="flex min-h-[52px] items-center justify-center gap-1.5 rounded-full border border-ink/15 px-3 text-sm font-medium transition hover:border-clay hover:bg-clay hover:text-white focus:outline-none focus:ring-4 focus:ring-clay/25">
+                      {s.name}{s.href.startsWith("http") ? <span aria-hidden>↗</span> : null}
                     </a>
                   </li>
                 ))}

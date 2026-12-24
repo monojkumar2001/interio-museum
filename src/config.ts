@@ -279,11 +279,20 @@ export const TEAM = {
   ],
 };
 
-/** Social links — real Interio Museum profiles. */
+/**
+ * Social links — Instagram / YouTube / Threads are the real Interio Museum
+ * profiles. LinkedIn, X, Discord, Facebook and Pinterest are placeholders:
+ * TODO replace "#" with the real profile link when each account is ready.
+ */
 export const SOCIALS = [
   { name: "Instagram", href: "https://www.instagram.com/interiomuseum/", icon: "instagram" },
   { name: "YouTube", href: "https://www.youtube.com/@interiomuseum", icon: "youtube" },
   { name: "Threads", href: "https://www.threads.com/@interiomuseum", icon: "threads" },
+  { name: "LinkedIn", href: "#", icon: "linkedin" }, // TODO replace link
+  { name: "X", href: "#", icon: "x" }, // TODO replace link
+  { name: "Discord", href: "#", icon: "discord" }, // TODO replace link
+  { name: "Facebook", href: "#", icon: "facebook" }, // TODO replace link
+  { name: "Pinterest", href: "#", icon: "pinterest" }, // TODO replace link
 ] as const;
 export const FOOTER_LINKS = [
   ["About","/about"],["Services","/services"],["Projects","/projects"],["Process","/process"],
