@@ -4,7 +4,10 @@ export const BRAND = {
   /** small-caps wordmark in the nav / preloader */
   mark: "Interio Museum",
   discipline: "Interior Architecture",
-  email: "studio@interiomuseum.example",
+  email: "interiomuseum05@gmail.com",
+  address: "Deep Apartment, 12/9, Iswar Choudhury Rd, Nr- Kharda Station (platform no 4 side), Opp – Muthut Finance Building.",
+  whatsapp: "+91 9330350328",
+  whatsappHref: "https://wa.me/919330350328",
   city: "Milan · Paris",
   footerNote: "© 2026 Interio Museum (fictional) · a scroll-scrub interior template",
 };
@@ -120,7 +123,7 @@ export const CLOSE = {
   title: ["Let's compose", "yours."],
   copy: "Tell us how you want to live. We'll design the rooms that make it feel inevitable.",
   cta: "Start a project",
-  contact: "studio@interiomuseum.example",
+  contact: "interiomuseum05@gmail.com",
   img: "/assets/img/project-1.jpg", // the finished, warm-lit room
 };
 

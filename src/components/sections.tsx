@@ -486,7 +486,7 @@ export function Footer() {
           <div>
             <p className="mb-6 text-[11px] uppercase tracking-[0.4em] text-clay-soft">Studio</p>
             <p className="text-sm font-light leading-relaxed text-plaster/70">
-              <a href={`mailto:${BRAND.email}`} className="hover:text-plaster">{BRAND.email}</a><br />{BRAND.city}
+              <a href={`mailto:${BRAND.email}`} className="hover:text-plaster">{BRAND.email}</a><br /><a href={BRAND.whatsappHref} target="_blank" rel="noreferrer" className="hover:text-plaster">WhatsApp: {BRAND.whatsapp}</a><br />{BRAND.address}
             </p>
             <a href="/contact" className="mt-8 inline-flex items-center gap-3 border border-plaster/25 px-7 py-3.5 text-[11px] uppercase tracking-[0.35em] transition-colors hover:border-clay hover:bg-clay hover:text-espresso">
               Book a consultation <span aria-hidden>→</span>
