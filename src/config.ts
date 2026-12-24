@@ -169,6 +169,21 @@ export const POSTS = [
   { slug:"light-is-the-last-material", title:"Light is the last material", date:"2026", copy:"Layered, warm and dimmable to the hour: lighting as architecture, not decoration.", body:["Light is laid last and felt first. We layer it — ambient, task and glow — so a room can be bright at noon and candle-quiet at ten.","Dimmers, warm colour temperature and shadow are design tools, not afterthoughts."] },
 ];
 
+
+/** THE TEAM — sample/fictional members for the template. Replace names, roles,
+ *  bios, years and `img` (existing /assets/img/… stills) with your real team. */
+export const TEAM = {
+  eyebrow: "The people",
+  title: "Meet the studio.",
+  intro: "A small team of designers, architects and makers. Sample profiles for this template — replace with your real team before launch.",
+  members: [
+    { name: "Elena Moretti", role: "Principal Designer", years: "14 years", initials: "EM", img: "/assets/img/project-1.jpg", tone: "#a67c4f", bio: "Sets the composition for every residence — proportion, light and the quiet confidence of a few things chosen well." },
+    { name: "Jonas Keller", role: "Interior Architect", years: "11 years", initials: "JK", img: "/assets/img/project-2.jpg", tone: "#5b5147", bio: "Resolves walls, ceilings and thresholds so the space is right before it is beautiful. Plans first, decoration last." },
+    { name: "Priya Nair", role: "Project Manager", years: "9 years", initials: "PN", img: "/assets/img/project-3.jpg", tone: "#b08d57", bio: "Keeps budget, timeline and trades in one calm line — from first drawing to the day the keys change hands." },
+    { name: "Marco Bianchi", role: "Lighting & Materials Lead", years: "12 years", initials: "MB", img: "/assets/img/project-4.jpg", tone: "#cdbfa6", bio: "Chooses oak, stone, plaster and brass you can touch, then lays light as the last material in every room." },
+  ],
+};
+
 /** Social links — replace "#" with your real profile URLs. */
 export const SOCIALS = [
   { name: "Instagram", href: "#", icon: "instagram" },
