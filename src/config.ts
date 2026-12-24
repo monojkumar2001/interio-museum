@@ -166,10 +166,101 @@ export const TESTIMONIALS = [
   { quote:"Every joint, every shadow was considered. The kitchen is now our favourite room.", name:"Sample client", detail:"Kitchen · fictional review for template" },
   { quote:"Calm process, clear budget, and light that makes evenings feel composed.", name:"Sample client", detail:"Living room · fictional review for template" },
 ];
+/** THE BLOG — cover images: use 1600×900 (16:9) JPG/WebP, replace `img`/`inlineImg`. */
 export const POSTS = [
-  { slug:"design-the-emptiness-first", title:"Design the emptiness first", date:"2026", copy:"Why proportion and light come before furniture — and how a bare shell tells you what it wants to become.", body:["A room is not a container. Before choosing a sofa or a stone, we study the emptiness: where light enters, how you cross the space, where the eye rests.","Only then do materials earn their place — oak where hands touch, plaster where light lands, brass where evening gathers."] },
-  { slug:"a-palette-you-can-touch", title:"A palette you can touch", date:"2026", copy:"Oak, marble, travertine, brass, linen, smoked glass — choosing materials that age into the room.", body:["Materials should improve with touch and time. Rift-sawn oak darkens, unlacquered brass records your hands, linen softens.","We keep palettes short — a few things chosen well, repeated with discipline across every room."] },
-  { slug:"light-is-the-last-material", title:"Light is the last material", date:"2026", copy:"Layered, warm and dimmable to the hour: lighting as architecture, not decoration.", body:["Light is laid last and felt first. We layer it — ambient, task and glow — so a room can be bright at noon and candle-quiet at ten.","Dimmers, warm colour temperature and shadow are design tools, not afterthoughts."] },
+  {
+    slug: "design-the-emptiness-first",
+    title: "Design the emptiness first",
+    category: "Design Philosophy",
+    date: "12 Dec 2026",
+    readTime: "5 min read",
+    author: "Elena Moretti",
+    authorRole: "Principal Designer",
+    img: "/assets/img/project-1.jpg",
+    inlineImg: "/assets/img/project-2.jpg",
+    inlineCaption: "Proportion and light, resolved before a single piece of furniture arrives.",
+    copy: "Why proportion and light come before furniture — and how a bare shell tells you what it wants to become.",
+    quote: "We design the emptiness first, then everything the emptiness deserves.",
+    sections: [
+      { heading: "Start with the shell, not the sofa", paragraphs: [
+        "A room is not a container. Before choosing a sofa or a stone, we study the emptiness: where light enters, how you cross the space, where the eye rests when you first walk in.",
+        "That study decides almost everything that follows — the height of a ceiling detail, the width of a doorway, the exact wall a painting will one day hold. Furniture chosen before proportion is furniture fighting the architecture.",
+      ]},
+      { heading: "Three questions we ask every room", paragraphs: [
+        "On the first visit we ask the space three questions, and we do not draw until it answers.",
+      ], list: [
+        "Where does the morning light land, and where should breakfast live?",
+        "What is the longest sightline — and what deserves to end it?",
+        "Where will the room be quietest at night, and what makes it feel that way?",
+      ]},
+      { heading: "Then, materials earn their place", paragraphs: [
+        "Only then do materials earn their place — oak where hands touch, plaster where light lands, brass where evening gathers. A short palette, repeated with discipline, reads as calm rather than sparse.",
+        "The result is a home that feels inevitable: nothing added for effect, nothing missing that you would reach for.",
+      ]},
+    ],
+  },
+  {
+    slug: "a-palette-you-can-touch",
+    title: "A palette you can touch",
+    category: "Materials",
+    date: "28 Nov 2026",
+    readTime: "4 min read",
+    author: "Marco Bianchi",
+    authorRole: "Lighting & Materials Lead",
+    img: "/assets/img/work-1.png",
+    inlineImg: "/assets/img/work-2.png",
+    inlineCaption: "Calacatta marble, book-matched — veining that continues across the joint.",
+    copy: "Oak, marble, travertine, brass, linen, smoked glass — choosing materials that age into the room.",
+    quote: "Materials should improve with touch and time, not merely survive them.",
+    sections: [
+      { heading: "Choose materials that age well", paragraphs: [
+        "Materials should improve with touch and time. Rift-sawn oak darkens where hands pass, unlacquered brass records your fingerprints into a soft patina, Belgian linen relaxes and softens with every wash.",
+        "We avoid finishes that only look good on day one. A home is not a showroom photograph; it is a surface you live against for years.",
+      ]},
+      { heading: "Keep the palette short", paragraphs: [
+        "We keep palettes short — a few things chosen well, repeated with discipline across every room. One timber, one stone, one metal, one textile family is usually enough.",
+      ], list: [
+        "European oak — rift-sawn and oiled, warm underfoot",
+        "Travertine and marble — honed, never polished to a glare",
+        "Brushed brass — unlacquered, allowed to change",
+        "Linen and smoked glass — softness and shadow",
+      ]},
+      { heading: "Detail every joint", paragraphs: [
+        "A palette succeeds or fails at its joints: where oak meets stone, where plaster turns a corner, where a brass handle meets a timber door. We detail those moments on paper long before they are built.",
+      ]},
+    ],
+  },
+  {
+    slug: "light-is-the-last-material",
+    title: "Light is the last material",
+    category: "Lighting",
+    date: "14 Nov 2026",
+    readTime: "4 min read",
+    author: "Marco Bianchi",
+    authorRole: "Lighting & Materials Lead",
+    img: "/assets/img/project-4.jpg",
+    inlineImg: "/assets/img/project-3.jpg",
+    inlineCaption: "Layered light at dusk — ambient, task and glow working together.",
+    copy: "Layered, warm and dimmable to the hour: lighting as architecture, not decoration.",
+    quote: "Light is laid last and felt first.",
+    sections: [
+      { heading: "Layer it, don't flood it", paragraphs: [
+        "Light is laid last and felt first. We layer it — ambient, task and glow — so a room can be bright at noon and candle-quiet at ten in the evening.",
+        "A single ceiling fixture flattens everything it touches. Three gentle sources at different heights give a room depth, shadow and mood.",
+      ]},
+      { heading: "Warmth is a specification", paragraphs: [
+        "Colour temperature, dimming range and beam angle are design decisions, not electrical afterthoughts.",
+      ], list: [
+        "Warm 2700K sources in living and sleeping rooms",
+        "Dimmers on every circuit, without exception",
+        "Shadow treated as a material, not a problem",
+        "Task light exactly where hands and pages are",
+      ]},
+      { heading: "Design for the hour you live in", paragraphs: [
+        "Most homes are lived in after dark. We design the evening first — the lamp by the reading chair, the glow under a shelf, the soft wash on plaster — and let daylight take care of itself.",
+      ]},
+    ],
+  },
 ];
 
 
