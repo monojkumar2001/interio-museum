@@ -2,5 +2,5 @@
 import { PageShell, Cta, h2, body } from "@/components/page-shell";
 import { PACKAGES } from "@/config";
 export const metadata={title:"Pricing — Interio Museum"};
-export default function Pricing(){return <PageShell eyebrow="Packages" title="Clear ranges, agreed early." intro="Indicative template pricing per m² — final budget is agreed in writing before work begins.">
+export default function Pricing(){return <PageShell eyebrow="Packages" title="Clear ranges, agreed early." intro="Indicative pricing in Indian Rupees (₹) per sq ft — final budget is agreed in writing before work begins.">
  <div className="grid gap-10 md:grid-cols-3">{PACKAGES.map(p=><div key={p.name} className="border border-ink/12 bg-plaster-deep p-9"><h2 className={h2}>{p.name}</h2><p className="mt-5 font-demeure text-3xl font-light text-clay">{p.price}</p><p className={body}>{p.copy}</p><ul className="mt-6 space-y-3 text-sm font-light text-stone">{p.points.map(x=><li key={x}>— {x}</li>)}</ul></div>)}</div><Cta/></PageShell>}

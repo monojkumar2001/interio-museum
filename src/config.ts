@@ -8,7 +8,7 @@ export const BRAND = {
   address: "Deep Apartment, 12/9, Iswar Choudhury Rd, Nr- Kharda Station (platform no 4 side), Opp – Muthut Finance Building.",
   whatsapp: "+91 9330350328",
   whatsappHref: "https://wa.me/919330350328",
-  city: "Milan · Paris",
+  city: "Khardah · Kolkata",
   footerNote: "© 2026 Interio Museum (fictional) · a scroll-scrub interior template",
 };
 
@@ -42,7 +42,7 @@ export const HERO = {
     { at: [0.6, 0.78], lines: ["At last, the life —", "the sofa, the books,", "the evening."] },
   ],
   reveal: "A home, composed.",
-  revealSub: "Penthouse — 320 m² · composed in a single take",
+  revealSub: "Penthouse — 3,400 sq ft · composed in a single take",
 };
 
 /** THE MANIFESTO — fills word by word as it scrolls through centre. */
@@ -74,15 +74,15 @@ export const WORK = {
   lead: {
     img: "/assets/img/project-1.jpg",
     name: "Skyline Penthouse",
-    place: "Milan, IT",
+    place: "Kolkata, IN",
     year: "2026",
-    area: "320 m²",
+    area: "3,400 sq ft",
     tag: "Full interior architecture",
   },
   grid: [
-    { img: "/assets/img/project-2.jpg", name: "The Reading Salon", place: "Paris, FR", year: "2025", area: "180 m²" },
-    { img: "/assets/img/project-3.jpg", name: "Garden Apartment", place: "Como, IT", year: "2025", area: "210 m²" },
-    { img: "/assets/img/project-4.jpg", name: "Dusk Residence", place: "Geneva, CH", year: "2024", area: "260 m²" },
+    { img: "/assets/img/project-2.jpg", name: "The Reading Salon", place: "Kolkata, IN", year: "2025", area: "1,900 sq ft" },
+    { img: "/assets/img/project-3.jpg", name: "Garden Apartment", place: "New Town, Kolkata", year: "2025", area: "2,250 sq ft" },
+    { img: "/assets/img/project-4.jpg", name: "Dusk Residence", place: "Salt Lake, Kolkata", year: "2024", area: "2,800 sq ft" },
   ],
 };
 
@@ -109,7 +109,7 @@ export const STATS = {
   items: [
     { value: 24, suffix: "", label: "Residences composed" },
     { value: 12, suffix: "", label: "Years in practice" },
-    { value: 41, suffix: "k m²", label: "Space brought to life" },
+    { value: 41, suffix: "k sq ft", label: "Space brought to life" },
     { value: 9, suffix: "", label: "Design awards" },
   ],
 };
@@ -128,12 +128,12 @@ export const CLOSE = {
 };
 
 export const PROJECTS = [
-  { slug:"skyline-penthouse", img:"/assets/img/project-1.jpg", name:"Skyline Penthouse", place:"Milan, IT", year:"2026", area:"320 m²", category:"Full Home", budget:"€€€ · premium range", timeline:"14 months", copy:"A full-home composition above the city — oak, stone and layered light turning a bare shell into a quiet, lived-in residence." },
-  { slug:"the-reading-salon", img:"/assets/img/project-2.jpg", name:"The Reading Salon", place:"Paris, FR", year:"2025", area:"180 m²", category:"Living Room", budget:"€€ · mid range", timeline:"7 months", copy:"A living room built around books, low light and long evenings — shelving, seating and shadow in balance." },
-  { slug:"garden-apartment", img:"/assets/img/project-3.jpg", name:"Garden Apartment", place:"Como, IT", year:"2025", area:"210 m²", category:"Full Home", budget:"€€€ · premium range", timeline:"11 months", copy:"Rooms that open to green — plaster, linen and travertine carrying the garden's calm indoors." },
-  { slug:"dusk-residence", img:"/assets/img/project-4.jpg", name:"Dusk Residence", place:"Geneva, CH", year:"2024", area:"260 m²", category:"Bedroom", budget:"€€ · mid range", timeline:"9 months", copy:"Bedrooms composed for dusk — smoked glass, warm brass and light that dims to the hour." },
-  { slug:"oak-kitchen", img:"/assets/img/work-1.png", name:"The Oak Kitchen", place:"Milan, IT", year:"2025", area:"48 m²", category:"Kitchen", budget:"€€ · mid range", timeline:"4 months", copy:"A kitchen in rift-sawn oak and honed stone, detailed joint by joint for daily ritual." },
-  { slug:"studio-office", img:"/assets/img/work-5.png", name:"Studio Office", place:"Paris, FR", year:"2024", area:"140 m²", category:"Office", budget:"€€ · mid range", timeline:"6 months", copy:"A working studio with the calm of a home — linen, plaster and focus-friendly light." },
+  { slug:"skyline-penthouse", img:"/assets/img/project-1.jpg", name:"Skyline Penthouse", place:"Kolkata, IN", year:"2026", area:"3,400 sq ft", category:"Full Home", budget:"₹65–80 lakh · premium range", timeline:"14 months", copy:"A full-home composition above the city — oak, stone and layered light turning a bare shell into a quiet, lived-in residence." },
+  { slug:"the-reading-salon", img:"/assets/img/project-2.jpg", name:"The Reading Salon", place:"Kolkata, IN", year:"2025", area:"1,900 sq ft", category:"Living Room", budget:"₹18–25 lakh · mid range", timeline:"7 months", copy:"A living room built around books, low light and long evenings — shelving, seating and shadow in balance." },
+  { slug:"garden-apartment", img:"/assets/img/project-3.jpg", name:"Garden Apartment", place:"New Town, Kolkata", year:"2025", area:"2,250 sq ft", category:"Full Home", budget:"₹45–58 lakh · premium range", timeline:"11 months", copy:"Rooms that open to green — plaster, linen and travertine carrying the garden's calm indoors." },
+  { slug:"dusk-residence", img:"/assets/img/project-4.jpg", name:"Dusk Residence", place:"Salt Lake, Kolkata", year:"2024", area:"2,800 sq ft", category:"Bedroom", budget:"₹22–30 lakh · mid range", timeline:"9 months", copy:"Bedrooms composed for dusk — smoked glass, warm brass and light that dims to the hour." },
+  { slug:"oak-kitchen", img:"/assets/img/work-1.png", name:"The Oak Kitchen", place:"Khardah, WB", year:"2025", area:"520 sq ft", category:"Kitchen", budget:"₹6.5–9 lakh · mid range", timeline:"4 months", copy:"A kitchen in rift-sawn oak and honed stone, detailed joint by joint for daily ritual." },
+  { slug:"studio-office", img:"/assets/img/work-5.png", name:"Studio Office", place:"Sector V, Kolkata", year:"2024", area:"1,500 sq ft", category:"Office", budget:"₹25–35 lakh · mid range", timeline:"6 months", copy:"A working studio with the calm of a home — linen, plaster and focus-friendly light." },
 ];
 export const SERVICES = [
   { name:"Living Room", copy:"Proportion, seating and light composed around how you gather, read and rest.", points:["Layout & flow","Custom shelving","Layered lighting"] },
@@ -149,17 +149,18 @@ export const PROCESS_STEPS = [
   { n:"04", name:"Build & Install", copy:"Joinery, surfaces and lighting installed and detailed joint by joint." },
   { n:"05", name:"Styling & Handover", copy:"Furniture, art and the final layer of light — then the keys, and the evening." },
 ];
+/** PRICING — Indian Rupee (₹), indicative sample rates per sq ft. Edit freely. */
 export const PACKAGES = [
-  { name:"Single Room", price:"From €180 / m²", copy:"One room, fully composed.", points:["Design concept & drawings","Material palette","Lighting plan","Styling guidance"] },
-  { name:"Full Home", price:"From €320 / m²", copy:"The complete residence, shell to styling.", points:["Interior architecture","Custom joinery design","Site supervision","Furniture & handover"] },
-  { name:"Office", price:"From €240 / m²", copy:"Workplaces composed for focus.", points:["Space planning","Workstations & meeting","Acoustic & lighting","Install coordination"] },
+  { name:"Single Room", price:"₹1,450–₹1,850 / sq ft", copy:"One room, fully composed.", points:["Design concept & drawings","Material palette","Lighting plan","Styling guidance"] },
+  { name:"Full Home", price:"₹1,850–₹2,500 / sq ft", copy:"The complete residence, shell to styling.", points:["Interior architecture","Custom joinery design","Site supervision","Furniture & handover"] },
+  { name:"Office", price:"₹1,650–₹2,200 / sq ft", copy:"Workplaces composed for focus.", points:["Space planning","Workstations & meeting","Acoustic & lighting","Install coordination"] },
 ];
 export const FAQS = [
-  { q:"How much does an interior project cost?", a:"It depends on area, materials and joinery. Our packages start from the per-m² ranges on the Pricing page; after a consultation we give a clear budget range before any work begins. (Template copy — replace with your real pricing.)" },
+  { q:"How much does an interior project cost?", a:"It depends on area, materials and joinery. Our indicative packages run from ₹1,450 to ₹2,500 per sq ft depending on scope and finish — for example, a 1,000 sq ft home typically falls around ₹18–25 lakh. After a consultation we give a clear budget range in writing before any work begins. (Sample pricing — edit in src/config.ts.)" },
   { q:"How long does a project take?", a:"A single room typically takes 3–5 months from drawings to handover; a full home 9–14 months. Your timeline is agreed in writing at the materials stage." },
   { q:"Do you offer a warranty?", a:"Workmanship is covered for an agreed period after handover, and manufacturer warranties apply to fixtures and appliances. Exact terms are set in your contract. (Template copy.)" },
   { q:"Can you work with our existing furniture?", a:"Yes — we design the emptiness first, then decide together what deserves to stay, be restored, or be replaced." },
-  { q:"Where do you work?", a:"This fictional template studio is shown in Milan · Paris. Replace with your real service area before launch." },
+  { q:"Where do you work?", a:"We are based in Khardah, near Kolkata, and take projects across Kolkata and West Bengal." },
 ];
 export const TESTIMONIALS = [
   { quote:"They designed the emptiness first — and somehow the room finally feels like us.", name:"Sample client", detail:"Full home · fictional review for template" },
