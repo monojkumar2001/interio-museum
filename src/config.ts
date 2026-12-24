@@ -279,14 +279,11 @@ export const TEAM = {
   ],
 };
 
-/** Social links — replace "#" with your real profile URLs. */
+/** Social links — real Interio Museum profiles. */
 export const SOCIALS = [
-  { name: "Instagram", href: "#", icon: "instagram" },
-  { name: "Facebook", href: "#", icon: "facebook" },
-  { name: "X", href: "#", icon: "x" },
-  { name: "LinkedIn", href: "#", icon: "linkedin" },
-  { name: "Pinterest", href: "#", icon: "pinterest" },
-  { name: "YouTube", href: "#", icon: "youtube" },
+  { name: "Instagram", href: "https://www.instagram.com/interiomuseum/", icon: "instagram" },
+  { name: "YouTube", href: "https://www.youtube.com/@interiomuseum", icon: "youtube" },
+  { name: "Threads", href: "https://www.threads.com/@interiomuseum", icon: "threads" },
 ] as const;
 export const FOOTER_LINKS = [
   ["About","/about"],["Services","/services"],["Projects","/projects"],["Process","/process"],

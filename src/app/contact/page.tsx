@@ -1,5 +1,5 @@
 import { PageShell, h2, body } from "@/components/page-shell";
-import { BRAND } from "@/config";
+import { BRAND, SOCIALS } from "@/config";
 
 export const metadata = { title: "Book a Consultation — Interio Museum" };
 const input =
@@ -44,6 +44,16 @@ export default function Contact() {
             <br />
             {BRAND.address}
           </p>
+          <p className="mt-8 text-[11px] uppercase tracking-[0.35em] text-clay">Follow us</p>
+          <ul className="mt-3 flex flex-wrap gap-x-7 gap-y-1">
+            {SOCIALS.map((s) => (
+              <li key={s.name}>
+                <a href={s.href} target="_blank" rel="noreferrer" className="inline-flex min-h-[44px] items-center text-sm font-light hover:text-clay">
+                  {s.name} <span aria-hidden className="ml-1.5">↗</span>
+                </a>
+              </li>
+            ))}
+          </ul>
           <a
             href={BRAND.whatsappHref}
             target="_blank"
