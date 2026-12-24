@@ -168,3 +168,18 @@ export const POSTS = [
   { slug:"a-palette-you-can-touch", title:"A palette you can touch", date:"2026", copy:"Oak, marble, travertine, brass, linen, smoked glass — choosing materials that age into the room.", body:["Materials should improve with touch and time. Rift-sawn oak darkens, unlacquered brass records your hands, linen softens.","We keep palettes short — a few things chosen well, repeated with discipline across every room."] },
   { slug:"light-is-the-last-material", title:"Light is the last material", date:"2026", copy:"Layered, warm and dimmable to the hour: lighting as architecture, not decoration.", body:["Light is laid last and felt first. We layer it — ambient, task and glow — so a room can be bright at noon and candle-quiet at ten.","Dimmers, warm colour temperature and shadow are design tools, not afterthoughts."] },
 ];
+
+/** Social links — replace "#" with your real profile URLs. */
+export const SOCIALS = [
+  { name: "Instagram", href: "#", icon: "instagram" },
+  { name: "Facebook", href: "#", icon: "facebook" },
+  { name: "X", href: "#", icon: "x" },
+  { name: "LinkedIn", href: "#", icon: "linkedin" },
+  { name: "Pinterest", href: "#", icon: "pinterest" },
+  { name: "YouTube", href: "#", icon: "youtube" },
+] as const;
+export const FOOTER_LINKS = [
+  ["About","/about"],["Services","/services"],["Projects","/projects"],["Process","/process"],
+  ["Pricing","/pricing"],["Contact","/contact"],["FAQ","/faq"],["Testimonials","/testimonials"],
+  ["Blog","/blog"],["Privacy","/privacy"],["Terms","/terms"],
+] as [string,string][];

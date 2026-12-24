@@ -5,7 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { SplitText } from "gsap/SplitText";
 import { Frame } from "./frame";
-import { BRAND, NAV, MANIFESTO, APPROACH, WORK, MATERIALS, STATS, CLOSE } from "@/config";
+import { BRAND, NAV, MANIFESTO, APPROACH, WORK, MATERIALS, STATS, CLOSE, SOCIALS, FOOTER_LINKS } from "@/config";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -444,17 +444,56 @@ export function Close() {
   );
 }
 
-/* ── Footer ──────────────────────────────────────────────────────── */
+/* ── Footer — espresso close: brand, every page, socials ─────────── */
+const SOCIAL_PATHS: Record<string, string> = {
+  instagram: "M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5a4.25 4.25 0 0 0 4.25 4.25h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5a4.25 4.25 0 0 0-4.25-4.25h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm5.25-2.75a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z",
+  facebook: "M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5h1.65V4.6c-.3-.04-1.3-.13-2.45-.13-2.4 0-4.05 1.47-4.05 4.17v2.26H7.5V14h2.7v8h3.3Z",
+  x: "M17.9 3H21l-6.78 7.74L22.2 21h-6.24l-4.89-6.4L5.47 21H2.34l7.25-8.28L2.4 3h6.4l4.42 5.85L17.9 3Zm-1.1 16.13h1.73L7.7 4.77H5.85L16.8 19.13Z",
+  linkedin: "M4.98 3.5a2.49 2.49 0 1 1 0 4.98 2.49 2.49 0 0 1 0-4.98ZM3 9h4v12H3V9Zm6.5 0h3.83v1.64h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.03-3.06-1.87-3.06-1.87 0-2.15 1.46-2.15 2.96V21h-4V9Z",
+  pinterest: "M12 2a10 10 0 0 0-3.64 19.32c-.05-.82-.1-2.07.02-2.96l1.17-4.96s-.3-.6-.3-1.48c0-1.38.8-2.42 1.8-2.42.85 0 1.26.64 1.26 1.4 0 .86-.55 2.14-.83 3.33-.24 1 .5 1.8 1.48 1.8 1.78 0 3.15-1.88 3.15-4.59 0-2.4-1.72-4.08-4.19-4.08a4.34 4.34 0 0 0-4.52 4.35c0 .86.33 1.79.75 2.29.08.1.1.19.07.29l-.28 1.13c-.04.18-.15.22-.34.13-1.25-.58-2.03-2.4-2.03-3.87 0-3.15 2.29-6.04 6.6-6.04 3.46 0 6.16 2.47 6.16 5.78 0 3.45-2.18 6.22-5.2 6.22-1.01 0-1.97-.53-2.29-1.15l-.63 2.38c-.23.87-.84 1.96-1.25 2.63A10 10 0 1 0 12 2Z",
+  youtube: "M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.27 3.6L9.6 15.6Z",
+};
 export function Footer() {
   return (
-    <footer className="bg-plaster px-6 py-16 md:px-10">
-      <div className="mx-auto flex max-w-[1400px] flex-col items-center justify-between gap-6 border-t border-ink/12 pt-10 md:flex-row">
-        <a href="/" className="font-demeure text-lg font-light tracking-[0.4em]">{BRAND.mark}</a>
-        <p className="text-[11px] uppercase tracking-[0.3em] text-stone">{BRAND.email} · {BRAND.city}</p>
-        <nav className="flex flex-wrap justify-center gap-5 text-[10px] uppercase tracking-[0.2em] text-stone/70">
-          <a href="/faq" className="hover:text-clay">FAQ</a><a href="/testimonials" className="hover:text-clay">Reviews</a><a href="/blog" className="hover:text-clay">Blog</a><a href="/privacy" className="hover:text-clay">Privacy</a><a href="/terms" className="hover:text-clay">Terms</a>
-        </nav>
-        <p className="text-[10px] uppercase tracking-[0.2em] text-stone/70">{BRAND.footerNote}</p>
+    <footer className="bg-espresso px-6 pb-10 pt-20 text-plaster md:px-10">
+      <div className="mx-auto max-w-[1400px]">
+        <div className="grid gap-14 border-b border-plaster/12 pb-16 md:grid-cols-[1.3fr_1fr_1fr]">
+          <div>
+            <a href="/" className="font-demeure text-3xl font-light">{BRAND.mark}</a>
+            <p className="mt-5 max-w-sm text-sm font-light leading-relaxed text-plaster/60">
+              An empty room is only a promise. {BRAND.discipline} — rooms composed in light, oak and stone.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              {SOCIALS.map((s) => (
+                <a key={s.name} href={s.href} aria-label={s.name} title={s.name}
+                  className="flex h-11 w-11 items-center justify-center rounded-full border border-plaster/20 text-plaster/75 transition-colors hover:border-clay hover:bg-clay hover:text-espresso">
+                  <svg viewBox="0 0 24 24" className="h-[18px] w-[18px] fill-current" aria-hidden><path d={SOCIAL_PATHS[s.icon]} /></svg>
+                </a>
+              ))}
+            </div>
+          </div>
+          <nav aria-label="Pages">
+            <p className="mb-6 text-[11px] uppercase tracking-[0.4em] text-clay-soft">Explore</p>
+            <ul className="grid grid-cols-2 gap-x-8 gap-y-3">
+              {FOOTER_LINKS.map(([label, href]) => (
+                <li key={href}><a href={href} className="text-sm font-light text-plaster/70 transition-colors hover:text-plaster">{label}</a></li>
+              ))}
+            </ul>
+          </nav>
+          <div>
+            <p className="mb-6 text-[11px] uppercase tracking-[0.4em] text-clay-soft">Studio</p>
+            <p className="text-sm font-light leading-relaxed text-plaster/70">
+              <a href={`mailto:${BRAND.email}`} className="hover:text-plaster">{BRAND.email}</a><br />{BRAND.city}
+            </p>
+            <a href="/contact" className="mt-8 inline-flex items-center gap-3 border border-plaster/25 px-7 py-3.5 text-[11px] uppercase tracking-[0.35em] transition-colors hover:border-clay hover:bg-clay hover:text-espresso">
+              Book a consultation <span aria-hidden>→</span>
+            </a>
+          </div>
+        </div>
+        <div className="flex flex-col items-center justify-between gap-3 pt-8 text-[10px] uppercase tracking-[0.25em] text-plaster/40 md:flex-row">
+          <p>{BRAND.footerNote}</p>
+          <p>{BRAND.discipline} · {BRAND.city}</p>
+        </div>
       </div>
     </footer>
   );
